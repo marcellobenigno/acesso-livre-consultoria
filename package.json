@@ -1,0 +1,37 @@
+{
+  "name": "acesso-livre-consultoria",
+  "version": "2.0.0",
+  "description": "Acesso Livre Consultoria - Soluções em Geotecnologias, WebGIS e Software Livre",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [
+    "geotecnologias",
+    "webgis",
+    "sig",
+    "qgis",
+    "geoserver",
+    "postgis",
+    "software-livre"
+  ],
+  "author": "Acesso Livre Consultoria",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "gh-pages": "^6.3.0",
+    "simple-icons": "^16.38.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@alpinejs/collapse": "^3.17.5",
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "alpinejs": "^3.17.5"
+  }
+}

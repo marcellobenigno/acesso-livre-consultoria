@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#EAF5F7"/>
+  <path d="M0 150 210 70l180 110 180-70 220 105 190-80 220 95M0 280l210-85 180 120 180-80 220 110 190-90 220 100M0 430l210-80 180 115 180-75 220 110 190-85 220 95M0 590l210-85 180 110 180-75 220 115 190-85 220 95" stroke="#B6D9E1" stroke-width="3"/>
+  <path d="m90 0 110 180-40 170 130 170-45 200M390 0l-70 180 100 160-45 170 90 210M700 0l-90 170 115 175-65 190 110 185M1000 0l-55 170 100 170-55 180 110 200" stroke="#CEE5E9" stroke-width="2"/>
+  <path d="m74 508 230-105 205 65 190-176 205 95 220-210" stroke="#2D7B9B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 16"/>
+  <g fill="#fff" stroke="#04AADE" stroke-width="5">
+    <circle cx="74" cy="508" r="17"/><circle cx="304" cy="403" r="17"/><circle cx="509" cy="468" r="17"/><circle cx="699" cy="292" r="17"/><circle cx="904" cy="387" r="17"/><circle cx="1124" cy="177" r="17"/>
+  </g>
+  <g fill="#153C4D" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">
+    <text x="72" y="660">ILUSTRAÇÃO CARTOGRÁFICA</text><text x="906" y="660">REDE URBANA</text>
+  </g>
+</svg>
