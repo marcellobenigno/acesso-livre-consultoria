@@ -1,511 +1,658 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <title>Acesso Livre - Consultoria, Treinamento, Geotecnologias</title>
-    <meta name="google-site-verification" content="i2LZCTlDQlBaW_J1s_tO-xq5R2helqJaU4gIOggMsLI"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="Responsive One Page Parallax Template"/>
-    <meta name="author" content="carlinhos.eco.br">
-    <meta charset="UTF-8"/>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <link rel="icon" type="image/ico" href="images/favicon.png"/>
-    <link href="css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="style.css" rel="stylesheet"/>
-    <link rel="stylesheet" href="css/prettyPhoto.css" type="text/css" media="screen"/>
-    <link href="css/jquery.bxslider.css" rel="stylesheet"/>
-    <link href="css/font-awesome.min.css" rel="stylesheet"/>
-    <link href='css/g1.css' rel='stylesheet' type='text/css'/>
-    <link href='css/g2.css' rel='stylesheet' type='text/css'>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acesso Livre Consultoria | WebGIS, plugins QGIS, treinamentos e ciência de dados</title>
+  <meta name="description" content="Transformamos dados geográficos em soluções práticas: sistemas WebGIS, plugins para QGIS, treinamentos em GIS open source e ciência de dados, com tecnologias livres." />
+  <meta name="keywords" content="Geotecnologias, WebGIS, SIG, QGIS, plugins QGIS, PyQGIS, GRASS, PostGIS, PostgreSQL, GeoServer, GeoDjango, Leaflet, Ciência de Dados, Software Livre, João Pessoa" />
+  <meta name="author" content="Acesso Livre Consultoria" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="google-site-verification" content="i2LZCTlDQlBaW_J1s_tO-xq5R2helqJaU4gIOggMsLI" />
+  <link rel="canonical" href="https://acessolivreconsultoria.com.br/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://acessolivreconsultoria.com.br/" />
+  <meta property="og:title" content="Acesso Livre Consultoria | Dados geográficos em soluções práticas" />
+  <meta property="og:description" content="Sistemas WebGIS, plugins para QGIS, treinamentos em GIS open source e ciência de dados, com tecnologias livres." />
+  <meta property="og:image" content="https://acessolivreconsultoria.com.br/images/logomarca_1400px.png" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" as="image" href="/images/otimizadas/insaqui.webp" imagesrcset="/images/otimizadas/insaqui-800.webp 800w, /images/otimizadas/insaqui.webp 1600w" imagesizes="(min-width: 1024px) 640px, 100vw" />
+  <script type="module" src="/src/main.js"></script>
 </head>
+<body x-data="site" @keydown.escape.window="closeModal(); mobileMenuOpen = false" class="bg-white">
+  <a href="#conteudo-principal" class="fixed left-3 top-3 z-[100] -translate-y-[200%] rounded-lg bg-ink-950 px-4 py-3 text-sm font-semibold text-white focus:translate-y-0">Pular para o conteúdo principal</a>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="75">
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="sticky top-0 z-40 border-b border-ink-100 bg-white">
+    <div class="container-x flex h-[4.75rem] items-center justify-between gap-6">
+      <a href="#inicio" class="shrink-0 rounded-md" aria-label="Acesso Livre Consultoria — início">
+        <picture>
+          <source srcset="/images/otimizadas/logomarca-520.webp" type="image/webp" />
+          <img src="/images/otimizadas/logomarca-520.png" alt="Acesso Livre Consultoria" width="520" height="189" class="h-14 w-auto" />
+        </picture>
+      </a>
 
-<!-- Preloader -->
-<div class="mask">
-    <div id="loader"></div>
-</div>
-<!--/Preloader -->
-
-<!-- Home Section -->
-<div id="home" class="parallax-slider">
-
-    <!-- Slider -->
-    <ul class="fullwidth-slider">
-
-        <!-- Slide 1 -->
-        <li class="slide" style="background-image: url(images/ps1.jpg)" data-anchor-target="section"
-            data-70-top="background-position: center 400px;" data-start="background-position: center 0px;">
-
-            <!-- Caption -->
-            <div class="caption">
-                <div class="caption-inside" data-anchor-target="section" data-start="top: 0px; opacity: 1;"
-                     data-200-top="top: 270px; opacity: 0;">
-                    <div class="slide-caption">
-                        <div class="vertical-align-middle">
-                            <!--<a href="index.html"><img class="img-globo" src="images/globo.png"> </a>-->
-                            <a href="index.html"><img class="img-globo" src="images/logomarca_500x182.png"> </a>
-                            <!--<h1 class="ultralarge">Acesso Livre</h1>-->
-                            <p style="color:#222; font-size:16px;">Soluções em GeoTecnologias</p>
-                            <p><a href="#empresa" class="carlinhos-button medium grey  move">Saiba mais!</a> &nbsp;&nbsp;&nbsp;
-                                <a href="#contact-parallax" class="carlinhos-button medium outline white move">fale
-                                    conosco!</a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!--/.Caption -->
-
-        </li>
-        <!--/.Slide 1 -->
-
-        <!-- Slide 2 -->
-        <li class="slide" style="background-image: url(images/ps3.jpg);" data-anchor-target="section"
-            data-70-top="background-position: center 400px;" data-start="background-position: center 0px;">
-
-            <!-- Caption -->
-            <div class="caption">
-                <div class="caption-inside" data-anchor-target="section" data-start="top: 0px; opacity: 1;"
-                     data-200-top="top: 270px; opacity: 0;">
-                    <div class="slide-caption">
-                        <div class="vertical-align-middle dark">
-                            <p class="georgia">Geotecnologias</p>
-                            <h1 class="ultralarge">Soluções Web</h1>
-                            <p>Conheça as nossas soluções baseadas em Softwares Livres para Geoprocessamento.</p>
-                            <p><a href="#consultoria" class="carlinhos-button medium grey move">Saiba mais</a></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!--/.Caption -->
-
-        </li>
-        <!--/.Slide 2 -->
-
-        <!-- Slide 3 -->
-        <li class="slide" style="background-image: url(images/ps2.jpg)" data-anchor-target="section"
-            data-70-top="background-position: center 400px;" data-start="background-position: center 0px;">
-
-            <!-- Caption -->
-            <div class="caption">
-                <div class="caption-inside" data-anchor-target="section" data-start="top: 0px; opacity: 1;"
-                     data-200-top="top: 270px; opacity: 0;">
-                    <div class="slide-caption">
-                        <div class="vertical-align-middle">
-                            <p class="georgia">Cursos a distância e in-company</p>
-                            <h1 class="ultralarge">Capacite-se!</h1>
-                            <p>Conheça nossa grade de treinamentos voltados para SIG, Banco de Dados Geográficos e muito
-                                mais.</p>
-                            <p><a href="#treinamento" class="carlinhos-button medium outline white move">Saiba mais</a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!--/.Caption -->
-
-        </li>
-        <!--/.Slide 3 -->
-
-    </ul>
-    <!--/.Slider -->
-
-</div>
-<!-- End Home Section -->
-
-<!-- Navigation -->
-<div id="navigation" class="navbar navbar-fixed-top">
-    <div class="navbar-inner ">
-        <div class="container no-padding"><a class="show-menu" data-toggle="collapse" data-target=".nav-collapse"> <span
-                class="show-menu-bar"></span> </a>
-            <div id="logo"><a class="external" href="index.html"></a></div>
-            <div class="nav-collapse collapse">
-                <ul class="nav">
-                    <li class="menu-1"><a class="colapse-menu1" href="#home">Home</a></li>
-                    <li class="menu-2"><a class="colapse-menu1" href="#empresa">Empresa</a></li>
-                    <li class="menu-3"><a class="colapse-menu1" href="#consultoria">Consultoria</a></li>
-                    <li class="menu-4"><a class="colapse-menu1" href="#treinamentos">Treinamento</a></li>
-                    <li class="menu-5"><a class="colapse-menu1" href="#portfolio">Projetos</a></li>
-                    <li class="menu-6"><a class="colapse-menu1" href="#contact-parallax">Contato</a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</div>
-<!--/Navigation -->
-
-<!-- empresa -->
-<section id="empresa">
-
-    <!-- Container -->
-    <div class="container">
-
-        <!-- Section Title -->
-        <div class="section-title">
-            <h1>empresa</h1>
-            <span class="border"></span>
-            <p>A <strong>Acesso Livre Consultoria</strong> é uma empresa do ramo de Geotecnologias que utiliza no
-                desenvolvimento de suas soluções Softwares Livres e de Código-Aberto. A nossa área de atuação
-                concentra-se em três principais áreas: desenvolvimento de soluções WebGIS,
-                implantação e suporte de Sistemas de Informações Geográficas (SIG) e capacitação profissional.</p>
-        </div>
-        <!--/Section Title -->
-
-        <div class="screens">
-            <div class="small-screen-left"><img class="element_from_left" src="images/small_left_screen.png" alt=""/>
-            </div>
-            <div class="small-screen-right"><img class="element_from_right" src="images/small_right_screen.png" alt=""/>
-            </div>
-            <div class="big-screen"><img class="element_fade_in" src="images/big_screen.png" alt=""/></div>
-        </div>
-    </div>
-    <!--/Container -->
-
-</section>
-<!--/empresa -->
-
-<!-- consultoria Parallax -->
-<div id="consultoria" class="parallax-left" style="background-image: url('images/separator2.jpg');"
-     data-stellar-background-ratio="0.6" data-stellar-vertical-offset="20">
-    <div class="parallax-overlay parallax-background-color">
-        <div class="container quote">
-            <!-- Container -->
-
-            <div class="one_half">
-                <h2 class="left-50">Consultoria</h2>
-                <div class="service-item text-left element_from_left"><span class="fa-stack fa-3x left"> <i
-                        class="fa fa-circle fa-2x fa-stack-2x"></i> <i
-                        class="fa fa-map-marker fa-stack-1x fa-inverse service-icon"></i></span>
-                    <h5>Desenvolvimento de soluções SIG-Web</h5>
-                    <p>Desenvolvemos Sistemas de Informações Geográficas para Web (SIG-WEB) utilizando as mais modernas
-                        soluções OpenSource do mercado.</p>
-                </div>
-                <div class="service-item text-left element_from_left"><span class="fa-stack fa-3x left"> <i
-                        class="fa fa-circle fa-2x fa-stack-2x"></i> <i
-                        class="fa fa-cloud fa-stack-1x fa-inverse service-icon"></i> </span>
-                    <h5>Desenvolvimento de Sistemas Web</h5>
-                    <p>Utilizamos Python e Django no desenvolvimento de aplicações Web.</p>
-                </div>
-                <div class="service-item text-left element_from_left"><span class="fa-stack fa-3x left"> <i
-                        class="fa fa-circle fa-2x fa-stack-2x"></i> <i
-                        class="fa fa-desktop fa-stack-1x fa-inverse service-icon"></i> </span>
-                    <h5>Implantação de Sistemas de Informação Geográfica</h5>
-                    <p>Realizamos a implantação de Sistema de Informações Geográficas para gerir melhor o seu
-                        negócio.</p>
-                </div>
-                <div class="service-item text-left element_from_left"><span class="fa-stack fa-3x left"> <i
-                        class="fa fa-circle fa-2x fa-stack-2x"></i> <i
-                        class="fa fa-book fa-stack-1x fa-inverse service-icon"></i> </span>
-                    <h5>Treinamentos</h5>
-                    <p>Temos as mais diversas capacitações profissionais na área de Geoprocessamento com Software
-                        Livre.</p>
-                </div>
-            </div>
-            <div class="one_half last"><img class="element_from_right" src="images/projects/7b.png" alt=""/></div>
-
-            <!--/Container -->
-        </div>
-    </div>
-</div>
-<!--/Quote Parallax -->
-
-<!-- Project Options -->
-<section id="treinamentos">
-
-    <!-- Container -->
-    <div class="container">
-        <div class="one_half"><img class="element_from_left" src="images/projects/treinamentos.png" alt=""/></div>
-        <div class="one_half last">
-            <h2>Conheça Nossos Cursos</h2>
-            <br>
-            <ul class="fa-ul">
-                <li><i class="fa-li fa fa-check"></i><b>QGIS</b><br><span>
-                    O QGIS é um dos mais completos softwares de SIG, possui diversos plugins que aumentam deixam ainda
-                    mais os seus recursos.
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>GRASS</b><br><span>
-                    O GRASS é um dos mais antigos e poderosos softwares de SIG, oferece uma série de ferramentas para
-                    análises de dados raster e vetorial.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>PostgreSQL e PostGIS</b><br><span>
-                    Quando se trata de armazenamento de dados espaciais, o SGBD PostgreSQL e a extensão espacial PostGIS
-                    oferecem uma das melhores soluções.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>Desenvolvimento de aplicações WebGIS com Python e GeoDjango</b>
-                    <br>
-                    Python e Django proporcionam o desenvolvimento rápido de aplicações Web. Somado este poder ao
-                    GeoDjango o desenvolvimento de aplicações WebGIS ganha ainda mais qualidade.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>GeoServer</b>
-                    <br>
-                    O GeoServer é um servidor de dados espaciais que possibilita a geração de Web Services OGC.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>MapServer</b>
-                    <br>
-                    O MapServer é um software livre que serve como ambiente de desenvolvimento para construção de
-                    aplicativos espaciais na internet.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>p.mapper framework</b><br><span>
-                    Baseado no MapServer, o p.mapper é um poderoso framework WebGIS.</span>
-                </li>
-                <li><i class="fa-li fa fa-check"></i><b>Leaflet.js</b><br><span>
-                    O Leaflet.js é uma biblioteca javascript ideal para se trabalhar com o GeoServer ou o GeoDjango,
-                    bastante flexível e cheia de plugins.</span>
-                </li>
-
-            </ul>
-            <a target="_blank" href="#contact-parallax" class="carlinhos-button medium grey move">Ligue agora!</a></div>
-    </div>
-    <!--/Container -->
-
-</section>
-<!--/Project Options -->
-
-<!-- Project Features -->
-<section id="project-features"></section>
-<!--/Project Features -->
-
-<!-- Portfolio -->
-<section id="portfolio" class="content">
-
-    <!-- Container -->
-    <div class="container portfolio-title">
-
-        <!-- Section Title -->
-        <div class="section-title">
-            <h1>Projetos</h1>
-            <span class="border"></span>
-            <p>Conheça nossos principais projetos e parceiros.</p>
-        </div>
-        <!--/Section Title -->
-
-    </div>
-    <!-- Container -->
-
-    <div class="portfolio-top"></div>
-
-    <!-- Portfolio Plus Filters -->
-    <div class="portfolio">
-
-        <!-- Portfolio Filters -->
-        <div id="filters" class="sixteen columns">
-            <ul class="clearfix">
-                <li><a id="all" href="#" data-filter="*" class="active">
-                    <h5>Todos</h5>
-                </a></li>
-                <li><a href="#" data-filter=".consultoria">
-                    <h5>Consultoria</h5>
-                </a></li>
-                <li><a href="#" data-filter=".treinamento">
-                    <h5>Treinamento</h5>
-                </a></li>
-                <li><a href="#" data-filter=".parceiro">
-                    <h5>Parceiros</h5>
-                </a></li>
-            </ul>
-        </div>
-        <!--/Portfolio Filters -->
-
-        <!-- Portfolio Wrap -->
-        <div id="portfolio-wrap">
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four consultoria">
-                <div class="portfolio-image"><img src="images/portfolio/portfolio1.jpg" alt="Portfolio 1"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/ProjetoDER2.png">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">SIGA - DER/PB</h4>
-                            <p class="project-categories">SIGA - Sistema de Informações Geográficas aplicado ao
-                                planejamento rodoviário.</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four consultoria">
-                <div class="portfolio-image"><img src="images/portfolio/portfolio2.jpg" alt="Portfolio 2"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/ProjetoDER1.png">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">SIGA - DER/PB</h4>
-                            <p class="project-categories">SIGA - Sistema de Informações Geográficas aplicado ao
-                                planejamento rodoviário.</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four parceiro">
-                <div class="portfolio-image"><img src="images/portfolio/portfolio3.jpg" alt="Portfolio 3"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/wof.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">WOF Engenharia</h4>
-                            <p class="project-categories">Desenvolvimento dos sistemas SIG-Urbano e SIG-Rural</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four   treinamento ">
-                <div class="portfolio-image"><img src="images/portfolio/embreve.jpg" alt="Portfolio 4"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/embreve.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">Em breve</h4>
-                            <p class="project-categories">texto</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four   treinamento ">
-                <div class="portfolio-image"><img src="images/portfolio/embreve.jpg" alt="Portfolio 5"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/embreve.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">Em breve</h4>
-                            <p class="project-categories">texto 5</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four   treinamento">
-                <div class="portfolio-image"><img src="images/portfolio/embreve.jpg" alt="Portfolio 6"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/embreve.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">Em breve</h4>
-                            <p class="project-categories">texto 6</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four   treinamento ">
-                <div class="portfolio-image"><img src="images/portfolio/embreve.jpg" alt="Portfolio 7"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/embreve.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">Em breve</h4>
-                            <p class="project-categories">texto 7</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-            <!-- Portfolio Item With PrettyPhoto  -->
-            <div class="portfolio-item one-four   treinamento ">
-                <div class="portfolio-image"><img src="images/portfolio/embreve.jpg" alt="Portfolio 8"/></div>
-                <a title="titulo" rel="prettyPhoto[galname]" href="images/portfolio/foto/embreve.jpg">
-                    <div class="project-overlay">
-                        <div class="project-info">
-                            <div class="zoom-icon"></div>
-                            <h4 class="project-name">Em breve</h4>
-                            <p class="project-categories">texto 8</p>
-                        </div>
-                    </div>
-                </a></div>
-            <!--/Portfolio Item With PrettyPhoto  -->
-
-        </div>
-        <!--/Portfolio Wrap -->
-
-    </div>
-    <!--/Portfolio Plus Filters -->
-
-    <div class="portfolio-bottom"></div>
-
-    <!-- Project Page Holder-->
-    <div id="project-page-holder">
-        <div class="clear"></div>
-        <div id="project-page-data"></div>
-    </div>
-    <!--/Project Page Holder-->
-
-</section>
-<!--/Portfolio -->
-
-<!-- Contact Parralax -->
-<div id="contact-parallax" class="parallax" style="background-image: url('images/separator3.jpg');"
-     data-stellar-background-ratio="0.6" data-stellar-vertical-offset="20">
-    <div class="parallax-overlay">
-        <div class="container">
-            <div class="contact-details">
-                <div class="phone-icon"><img src="images/phone_white_big.png" alt=""/></div>
-                <div class="company-phone"><a>(83) 98899.8853</a></div>
-                <i class="fa fa-envelope-o fa-inverse fa-2x"></i>
-                <h5 class="company-email">acessolivre.tecnologia@gmail.com</h5>
-                <i class="fa fa-map-marker fa-inverse fa-2x"></i>
-                <h5 class="company-address">Rua Fco. Mendes, 22 - Estados, João Pessoa - PB, 58031-270</h5>
-            </div>
-        </div>
-    </div>
-</div>
-<!--/Contact Parralax -->
-
-<!-- Contact Section -->
-<section id="contact">
-
-    <!-- Map-->
-    <div id="map_canvas"></div>
-    <!--End Map-->
-
-</section>
-<!--/Contact Section -->
-
-<!-- Footer -->
-<footer>
-    <div class="container no-padding"><a id="back-top">
-        <div id="menu_top">
-            <div id="menu_top_inside"></div>
-        </div>
-    </a>
-        <ul class="socials-icons">
-            <li><a href="#"><img src="images/facebook.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/youtube.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/twitter.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/google.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/skype.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/picasa.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/linkedin.png" alt=""/></a></li>
-            <li><a href="#"><img src="images/rss.png" alt=""/></a></li>
+      <nav class="hidden lg:block" aria-label="Navegação principal">
+        <ul class="flex items-center gap-1 text-[0.9375rem] font-semibold text-ink-700">
+          <li><a href="#servicos" class="rounded-md px-3 py-2 transition-colors hover:text-brand-700">Serviços</a></li>
+          <li><a href="#como-funciona" class="rounded-md px-3 py-2 transition-colors hover:text-brand-700">Como trabalhamos</a></li>
+          <li><a href="#treinamentos" class="rounded-md px-3 py-2 transition-colors hover:text-brand-700">Treinamentos</a></li>
+          <li><a href="#portfolio" class="rounded-md px-3 py-2 transition-colors hover:text-brand-700">Projetos</a></li>
+          <li><a href="#empresa" class="rounded-md px-3 py-2 transition-colors hover:text-brand-700">Sobre</a></li>
         </ul>
-        <p class="copyright">2017 &copy; Acesso Livre Consultoria. Todos os direitos reservados. By <a
-                href="http://carlinhos.eco.br" target="_blank">Carlinhos</a></p>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contato" class="btn btn-primary hidden min-h-11 px-5 sm:inline-flex">Fale conosco</a>
+        <button type="button" class="grid size-11 place-items-center rounded-lg border border-ink-200 text-lg text-ink-900 lg:hidden"
+          @click="mobileMenuOpen = !mobileMenuOpen"
+          :aria-expanded="mobileMenuOpen.toString()"
+          aria-controls="menu-movel"
+          :aria-label="mobileMenuOpen ? 'Fechar menu' : 'Abrir menu'">
+          <i class="fa-solid" :class="mobileMenuOpen ? 'fa-xmark' : 'fa-bars'" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
-</footer>
-<!--/Footer -->
 
+    <nav id="menu-movel" class="border-t border-ink-100 bg-white lg:hidden" x-show="mobileMenuOpen" x-collapse x-cloak aria-label="Navegação móvel">
+      <ul class="container-x flex flex-col py-3 text-base font-semibold text-ink-800">
+        <li><a href="#servicos" @click="mobileMenuOpen = false" class="block border-b border-ink-100 py-3.5">Serviços</a></li>
+        <li><a href="#como-funciona" @click="mobileMenuOpen = false" class="block border-b border-ink-100 py-3.5">Como trabalhamos</a></li>
+        <li><a href="#treinamentos" @click="mobileMenuOpen = false" class="block border-b border-ink-100 py-3.5">Treinamentos</a></li>
+        <li><a href="#portfolio" @click="mobileMenuOpen = false" class="block border-b border-ink-100 py-3.5">Projetos</a></li>
+        <li><a href="#empresa" @click="mobileMenuOpen = false" class="block border-b border-ink-100 py-3.5">Sobre</a></li>
+        <li class="pt-4"><a href="#contato" @click="mobileMenuOpen = false" class="btn btn-primary w-full">Fale conosco</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<script src='js/jquery.min.js'></script>
-<script src="js/jquery.sticky.js"></script>
-<script src="js/jquery.easing-1.3.pack.js" type="text/javascript"></script>
-<script src="js/bootstrap.min.js" type="text/javascript"></script>
-<script src="js/jquery.parallax-1.1.3.js" type="text/javascript"></script>
-<script src="js/appear.js" type="text/javascript"></script>
-<script src="js/jquery.prettyPhoto.js" type="text/javascript"></script>
-<script src="js/isotope.js" type="text/javascript"></script>
-<script src="js/jquery.bxslider.min.js"></script>
-<script src="js/skrollr.js"></script>
-<script async defer
-        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCy2SDSod2_JS6X3qxiA-aAyBKralsWjKo&callback=initMap"
-        type="text/javascript"></script>
-<script src="js/scripts.js" type="text/javascript"></script>
+  <main id="conteudo-principal">
 
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="relative isolate overflow-hidden bg-ink-50" aria-labelledby="hero-titulo">
+      <div class="dot-grid fade-mask absolute inset-0 -z-10 opacity-70" aria-hidden="true"></div>
+      <div class="contours absolute -right-24 bottom-0 -z-10 hidden h-2/3 w-3/5 opacity-[0.12] lg:block" aria-hidden="true"></div>
+
+      <div class="container-x grid items-center gap-14 py-16 sm:py-20 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12 lg:py-24">
+        <div>
+          <p class="eyebrow">Consultoria em geotecnologias</p>
+          <h1 id="hero-titulo" class="text-[2.5rem] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-[3.6rem]">
+            Transformamos dados geográficos em <span class="text-brand-700">soluções práticas.</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-ink-700">
+            Desenvolvemos sistemas de mapas para a web, plugins para QGIS e análises de dados — e capacitamos equipes para trabalhar com geotecnologias livres, com autonomia.
+          </p>
+
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href="https://wa.me/5583988998853?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20com%20a%20Acesso%20Livre%20Consultoria." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> Conversar sobre um projeto<span class="sr-only"> (abre o WhatsApp em nova aba)</span>
+            </a>
+            <a href="#servicos" class="btn btn-secondary">Conhecer os serviços</a>
+          </div>
+
+          <ul class="mt-10 flex flex-col gap-3 border-t border-ink-200 pt-6 text-[0.9375rem] font-medium text-ink-700 sm:flex-row sm:flex-wrap sm:gap-x-8">
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-code-branch text-brand-700" aria-hidden="true"></i> Tecnologias abertas</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-ruler-combined text-brand-700" aria-hidden="true"></i> Soluções sob medida</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-layer-group text-brand-700" aria-hidden="true"></i> Do dado à interface</li>
+          </ul>
+        </div>
+
+        <figure class="relative mx-auto w-full max-w-xl lg:max-w-none">
+          <div class="relative rounded-2xl border border-ink-200 bg-white p-2.5 shadow-[0_24px_60px_-28px_rgb(14_29_35/0.35)]">
+            <button type="button" class="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl bg-ink-100"
+              @click="openModal('/images/otimizadas/insaqui.webp', 'INSAqui – INSA', 'Mapa interativo das ações dos projetos do Instituto Nacional do Semiárido.')"
+              aria-label="Ampliar captura do INSAqui">
+              <img src="/images/otimizadas/insaqui.webp" srcset="/images/otimizadas/insaqui-800.webp 800w, /images/otimizadas/insaqui.webp 1600w" sizes="(min-width: 1024px) 640px, 100vw"
+                alt="Tela do INSAqui: mapa do Nordeste com as ações dos projetos do INSA agrupadas por localidade, painel de filtros e detalhes de uma ação selecionada"
+                width="1600" height="905" fetchpriority="high" class="aspect-[16/9] w-full object-cover object-left-top" />
+              <span class="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-md bg-ink-950/85 px-3 py-1.5 text-xs font-semibold text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+                <i class="fa-solid fa-expand" aria-hidden="true"></i> Ampliar
+              </span>
+            </button>
+            <!-- Rosa dos ventos e escala: detalhe cartográfico decorativo -->
+            <svg class="pointer-events-none absolute -left-4 -top-4 size-12 rounded-full border border-ink-200 bg-white p-2 text-ink-800 shadow-sm" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3 20 16h-8z" fill="currentColor" /><path d="M16 29 12 16h8z" fill="none" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </div>
+          <figcaption class="mt-4 flex items-start gap-3 text-sm text-ink-600">
+            <span class="mt-1.5 size-2 shrink-0 rounded-full bg-brand-500" aria-hidden="true"></span>
+            <span><strong class="font-semibold text-ink-900">INSAqui · INSA</strong> — mapa interativo das ações dos projetos do Instituto Nacional do Semiárido.</span>
+            <span class="ml-auto hidden shrink-0 items-end gap-0 tabular-nums text-[0.6875rem] text-ink-500 sm:flex" aria-hidden="true">
+              <span class="flex flex-col items-start"><span>0</span><span class="mt-0.5 block h-1.5 w-10 border border-ink-500 bg-ink-500"></span></span>
+              <span class="flex flex-col items-start"><span>&nbsp;</span><span class="mt-0.5 block h-1.5 w-10 border border-l-0 border-ink-500"></span></span>
+              <span class="ml-1 pb-0.5">km</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ TECNOLOGIAS ============ -->
+    <section class="border-y border-ink-100 bg-white" aria-labelledby="tecnologias-titulo">
+      <div class="container-x flex flex-col gap-5 py-8 lg:flex-row lg:items-center lg:gap-12">
+        <h2 id="tecnologias-titulo" class="shrink-0 text-sm font-semibold text-ink-600 lg:max-w-36">Trabalhamos com um ecossistema aberto</h2>
+        <ul class="flex flex-wrap items-center gap-x-6 gap-y-4 text-sm font-semibold text-ink-800 lg:flex-1 lg:justify-between">
+          <li class="flex items-center gap-2"><img src="/images/software/qgis.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />QGIS</li>
+          <li class="flex items-center gap-2"><img src="/images/software/grass.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />GRASS GIS</li>
+          <li class="flex items-center gap-2"><img src="/images/software/postgresql.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />PostgreSQL / PostGIS</li>
+          <li class="flex items-center gap-2"><img src="/images/software/geoserver.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />GeoServer</li>
+          <li class="flex items-center gap-2"><img src="/images/software/python.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />Python</li>
+          <li class="flex items-center gap-2"><img src="/images/software/django.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />GeoDjango</li>
+          <li class="flex items-center gap-2"><img src="/images/software/leaflet-icon.svg" alt="" width="24" height="24" class="size-6" loading="lazy" />Leaflet</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section id="servicos" class="section bg-white" aria-labelledby="servicos-titulo">
+      <div class="container-x">
+        <div class="max-w-3xl">
+          <p class="eyebrow">O que fazemos</p>
+          <h2 id="servicos-titulo" class="section-title">Quatro frentes, um mesmo objetivo: fazer seus dados geográficos trabalharem por você.</h2>
+          <p class="section-lede">Atuamos do planejamento à entrega — construindo a ferramenta certa ou preparando a sua equipe para usá-la.</p>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-2">
+          <!-- WebGIS -->
+          <article class="flex flex-col rounded-2xl border border-ink-200 bg-white p-7 transition-colors hover:border-brand-300 sm:p-8">
+            <span class="grid size-12 place-items-center rounded-xl bg-brand-50 text-xl text-brand-700" aria-hidden="true"><i class="fa-solid fa-map-location-dot"></i></span>
+            <h3 class="mt-6 text-xl font-bold tracking-tight">Sistemas web geográficos (WebGIS)</h3>
+            <p class="mt-3 leading-relaxed text-ink-700">Mapas interativos e sistemas acessados pelo navegador para consultar, cadastrar e analisar informações no território — sem instalar nada.</p>
+            <ul class="mt-5 space-y-2.5 text-[0.9375rem] text-ink-800">
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Informação geográfica acessível a toda a equipe, no computador ou no celular</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Consultas, filtros e relatórios pensados para o seu fluxo de trabalho</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Dados centralizados em banco geográfico e publicados como serviços de mapas</li>
+            </ul>
+            <ul class="mt-auto flex flex-wrap gap-2 pt-7" aria-label="Tecnologias">
+              <li class="tag">PostGIS</li><li class="tag">GeoServer</li><li class="tag">GeoDjango</li><li class="tag">Leaflet</li>
+            </ul>
+          </article>
+
+          <!-- Plugins QGIS -->
+          <article class="flex flex-col rounded-2xl border border-ink-200 bg-white p-7 transition-colors hover:border-brand-300 sm:p-8">
+            <span class="grid size-12 place-items-center rounded-xl bg-brand-50 text-xl text-brand-700" aria-hidden="true"><i class="fa-solid fa-puzzle-piece"></i></span>
+            <h3 class="mt-6 text-xl font-bold tracking-tight">Plugins para QGIS</h3>
+            <p class="mt-3 leading-relaxed text-ink-700">Ferramentas personalizadas que funcionam dentro do QGIS para automatizar tarefas repetitivas e padronizar a forma como a equipe trabalha.</p>
+            <ul class="mt-5 space-y-2.5 text-[0.9375rem] text-ink-800">
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Menos etapas manuais e menos chance de erro</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Processos padronizados, com o mesmo resultado para todos</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Tudo no software que a equipe já conhece</li>
+            </ul>
+            <div class="mt-auto flex flex-col gap-5 pt-7">
+              <ul class="flex flex-wrap gap-2" aria-label="Tecnologias">
+                <li class="tag">QGIS</li><li class="tag">Python</li><li class="tag">PyQGIS</li>
+              </ul>
+              <a href="#portfolio" class="text-link" @click="activeProjectFilter = 'plugins'">Ver plugins publicados <i class="fa-solid fa-arrow-right text-sm" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Treinamentos -->
+          <article class="flex flex-col rounded-2xl border border-ink-200 bg-white p-7 transition-colors hover:border-brand-300 sm:p-8">
+            <span class="grid size-12 place-items-center rounded-xl bg-brand-50 text-xl text-brand-700" aria-hidden="true"><i class="fa-solid fa-chalkboard-user"></i></span>
+            <h3 class="mt-6 text-xl font-bold tracking-tight">Treinamentos em GIS open source</h3>
+            <p class="mt-3 leading-relaxed text-ink-700">Capacitação prática em ferramentas livres de geoprocessamento e desenvolvimento, a distância ou in-company (na sua instituição).</p>
+            <ul class="mt-5 space-y-2.5 text-[0.9375rem] text-ink-800">
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Conteúdo que pode acompanhar o desafio da sua equipe</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Turmas fechadas para equipes e instituições</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Autonomia para usar e manter as ferramentas no dia a dia</li>
+            </ul>
+            <div class="mt-auto pt-7">
+              <a href="#treinamentos" class="text-link">Ver temas dos treinamentos <i class="fa-solid fa-arrow-right text-sm" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <!-- Ciência de dados -->
+          <article class="flex flex-col rounded-2xl border border-ink-200 bg-white p-7 transition-colors hover:border-brand-300 sm:p-8">
+            <span class="grid size-12 place-items-center rounded-xl bg-brand-50 text-xl text-brand-700" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+            <h3 class="mt-6 text-xl font-bold tracking-tight">Ciência de dados</h3>
+            <p class="mt-3 leading-relaxed text-ink-700">Organização, análise e visualização de dados — com ou sem componente geográfico — para responder perguntas concretas da sua organização.</p>
+            <ul class="mt-5 space-y-2.5 text-[0.9375rem] text-ink-800">
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Dados dispersos reunidos, limpos e prontos para análise</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Análises espaciais e indicadores que apoiam decisões</li>
+              <li class="flex gap-3"><i class="fa-solid fa-check mt-1 text-brand-700" aria-hidden="true"></i>Rotinas automatizadas, que podem ser repetidas sempre que os dados mudarem</li>
+            </ul>
+            <ul class="mt-auto flex flex-wrap gap-2 pt-7" aria-label="Tecnologias">
+              <li class="tag">Python</li><li class="tag">PostgreSQL / PostGIS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section id="diferenciais" class="section relative isolate overflow-hidden bg-ink-950 text-ink-200" aria-labelledby="diferenciais-titulo">
+      <div class="dot-grid-dark absolute inset-0 -z-10 [mask-image:linear-gradient(to_bottom,#000,transparent_80%)]" aria-hidden="true"></div>
+      <div class="container-x">
+        <div class="grid gap-6 lg:grid-cols-[1fr_1fr] lg:items-end">
+          <div>
+            <p class="eyebrow eyebrow-on-dark">Por que a Acesso Livre</p>
+            <h2 id="diferenciais-titulo" class="section-title !text-white">Geotecnologia deve ampliar possibilidades — e não criar dependências.</h2>
+          </div>
+          <p class="text-lg leading-relaxed text-ink-300 lg:pb-1">É essa ideia que orienta a forma como escolhemos as ferramentas, conduzimos os projetos e conversamos com cada cliente.</p>
+        </div>
+
+        <ul class="mt-14 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="bg-ink-950 p-7">
+            <i class="fa-solid fa-ruler-combined text-xl text-brand-300" aria-hidden="true"></i>
+            <h3 class="mt-5 text-lg font-bold !text-white">Soluções sob medida</h3>
+            <p class="mt-2.5 leading-relaxed text-ink-300">Cada projeto parte do problema real da sua organização, não de um pacote pronto.</p>
+          </li>
+          <li class="bg-ink-950 p-7">
+            <i class="fa-solid fa-lock-open text-xl text-brand-300" aria-hidden="true"></i>
+            <h3 class="mt-5 text-lg font-bold !text-white">Tecnologias abertas</h3>
+            <p class="mt-2.5 leading-relaxed text-ink-300">Software livre e de código aberto: sem custo de licença, com transparência e liberdade para adaptar e evoluir.</p>
+          </li>
+          <li class="bg-ink-950 p-7">
+            <i class="fa-solid fa-layer-group text-xl text-brand-300" aria-hidden="true"></i>
+            <h3 class="mt-5 text-lg font-bold !text-white">Conhecimento de ponta a ponta</h3>
+            <p class="mt-2.5 leading-relaxed text-ink-300">Do banco de dados geográfico à tela no navegador, da análise à capacitação de quem vai usar.</p>
+          </li>
+          <li class="bg-ink-950 p-7">
+            <i class="fa-solid fa-people-group text-xl text-brand-300" aria-hidden="true"></i>
+            <h3 class="mt-5 text-lg font-bold !text-white">Foco em quem vai usar</h3>
+            <p class="mt-2.5 leading-relaxed text-ink-300">Explicamos as escolhas técnicas em linguagem clara e pensamos a solução para a rotina da sua equipe.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section id="como-funciona" class="section bg-white" aria-labelledby="como-funciona-titulo">
+      <div class="container-x">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Como trabalhamos</p>
+          <h2 id="como-funciona-titulo" class="section-title">Um caminho simples, da primeira conversa à entrega.</h2>
+        </div>
+
+        <ol class="relative mt-14 grid gap-10 lg:grid-cols-4 lg:gap-8">
+          <span class="route-line absolute left-6 right-[calc((100%-6rem)/4-1.5rem)] top-6 hidden h-0.5 lg:block" aria-hidden="true"></span>
+          <span class="route-line-vertical absolute bottom-6 left-6 top-6 w-0.5 lg:hidden" aria-hidden="true"></span>
+          <li class="relative flex gap-5 lg:block">
+            <span class="relative grid size-12 shrink-0 place-items-center rounded-full border-2 border-brand-500 bg-white tabular-nums text-sm font-bold text-brand-800">01</span>
+            <div class="lg:mt-6">
+              <h3 class="text-lg font-bold">Conversa inicial</h3>
+              <p class="mt-2 leading-relaxed text-ink-700">Você conta o contexto, os dados disponíveis e o que precisa resolver.</p>
+            </div>
+          </li>
+          <li class="relative flex gap-5 lg:block">
+            <span class="relative grid size-12 shrink-0 place-items-center rounded-full border-2 border-brand-500 bg-white tabular-nums text-sm font-bold text-brand-800">02</span>
+            <div class="lg:mt-6">
+              <h3 class="text-lg font-bold">Entendimento do problema</h3>
+              <p class="mt-2 leading-relaxed text-ink-700">Olhamos para os dados, os processos e as pessoas envolvidas para definir o que realmente precisa ser feito.</p>
+            </div>
+          </li>
+          <li class="relative flex gap-5 lg:block">
+            <span class="relative grid size-12 shrink-0 place-items-center rounded-full border-2 border-brand-500 bg-white tabular-nums text-sm font-bold text-brand-800">03</span>
+            <div class="lg:mt-6">
+              <h3 class="text-lg font-bold">Proposta da solução</h3>
+              <p class="mt-2 leading-relaxed text-ink-700">Apresentamos escopo, tecnologias e etapas de forma clara, para você decidir com segurança.</p>
+            </div>
+          </li>
+          <li class="relative flex gap-5 lg:block">
+            <span class="relative grid size-12 shrink-0 place-items-center rounded-full bg-brand-700 text-white"><span class="tabular-nums text-sm font-bold">04</span></span>
+            <div class="lg:mt-6">
+              <h3 class="text-lg font-bold">Desenvolvimento ou capacitação</h3>
+              <p class="mt-2 leading-relaxed text-ink-700">Construímos a solução ou realizamos o treinamento, mantendo você informado em cada etapa.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TREINAMENTOS ============ -->
+    <section id="treinamentos" class="section bg-ink-50" aria-labelledby="treinamentos-titulo">
+      <div class="container-x">
+        <div class="grid gap-6 lg:grid-cols-[1.1fr_1fr] lg:items-end">
+          <div>
+            <p class="eyebrow">Treinamentos</p>
+            <h2 id="treinamentos-titulo" class="section-title">Conhecimento que fica na equipe.</h2>
+          </div>
+          <p class="text-lg leading-relaxed text-ink-700 lg:pb-1">Treinamentos a distância e in-company em SIG, bancos de dados geográficos e desenvolvimento. Veja os temas e consulte uma turma pelo WhatsApp.</p>
+        </div>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <template x-for="course in courses" :key="course.id">
+            <article class="flex flex-col rounded-2xl border border-ink-200 bg-white p-6">
+              <div class="flex items-center gap-4">
+                <span class="grid size-12 shrink-0 place-items-center rounded-xl border border-ink-100 bg-white">
+                  <img :src="course.logo" alt="" width="28" height="28" class="size-7 object-contain" loading="lazy" />
+                </span>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-[0.08em] text-brand-700" x-text="course.category"></p>
+                  <h3 class="mt-0.5 text-lg font-bold" x-text="course.name"></h3>
+                </div>
+              </div>
+              <p class="mt-4 text-[0.9375rem] leading-relaxed text-ink-700" x-text="course.summary"></p>
+
+              <div :id="'conteudo-' + course.id" x-show="expandedCourse === course.id" x-collapse x-cloak>
+                <ul class="mt-4 space-y-2 border-t border-ink-100 pt-4 text-[0.9375rem] text-ink-800">
+                  <template x-for="topic in course.topics" :key="topic">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-angle-right mt-1 text-xs text-brand-700" aria-hidden="true"></i><span x-text="topic"></span></li>
+                  </template>
+                </ul>
+              </div>
+
+              <div class="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 pt-5">
+                <button type="button" class="inline-flex items-center gap-2 rounded-md text-[0.9375rem] font-bold text-ink-900 hover:text-brand-700"
+                  @click="expandedCourse = expandedCourse === course.id ? null : course.id"
+                  :aria-expanded="(expandedCourse === course.id).toString()"
+                  :aria-controls="'conteudo-' + course.id">
+                  <i class="fa-solid text-xs" :class="expandedCourse === course.id ? 'fa-minus' : 'fa-plus'" aria-hidden="true"></i>
+                  <span x-text="expandedCourse === course.id ? 'Ocultar conteúdo' : 'Ver conteúdo'"></span>
+                </button>
+                <a :href="course.whatsapp" target="_blank" rel="noopener noreferrer" class="text-link text-[0.9375rem]">
+                  Consultar turma <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i><span class="sr-only"> (abre o WhatsApp em nova aba)</span>
+                </a>
+              </div>
+            </article>
+          </template>
+        </div>
+
+        <div class="mt-8 flex flex-col gap-5 rounded-2xl border border-brand-200 bg-brand-50 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div>
+            <h3 class="text-lg font-bold">Precisa de um treinamento para a sua equipe ou instituição?</h3>
+            <p class="mt-1.5 text-ink-700">Converse conosco sobre capacitação in-company e turmas fechadas.</p>
+          </div>
+          <a href="https://wa.me/5583988998853?text=Ol%C3%A1!%20Gostaria%20de%20uma%20proposta%20de%20treinamento%20in-company." target="_blank" rel="noopener noreferrer" class="btn btn-primary shrink-0">
+            <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> Conversar sobre treinamento<span class="sr-only"> (abre o WhatsApp em nova aba)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section id="portfolio" class="section bg-white" aria-labelledby="projetos-titulo">
+      <div class="container-x">
+        <div class="grid gap-6 lg:grid-cols-[1.1fr_1fr] lg:items-end">
+          <div>
+            <p class="eyebrow">Projetos e plugins</p>
+            <h2 id="projetos-titulo" class="section-title">Geografia aplicada a problemas reais.</h2>
+          </div>
+          <p class="text-lg leading-relaxed text-ink-700 lg:pb-1">Uma seleção de sistemas que desenvolvemos e mantemos — em planejamento rodoviário, gestão territorial, pesquisa ambiental e infraestrutura — e de plugins de código aberto para QGIS.</p>
+        </div>
+
+        <div class="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filtrar projetos">
+          <template x-for="filter in [{ id: 'todos', label: 'Todos' }, { id: 'sistemas', label: 'Sistemas e projetos' }, { id: 'plugins', label: 'Plugins QGIS' }]" :key="filter.id">
+            <button type="button" class="min-h-11 rounded-full border px-4 text-sm font-semibold transition-colors"
+              :class="activeProjectFilter === filter.id ? 'border-ink-950 bg-ink-950 text-white' : 'border-ink-200 bg-white text-ink-800 hover:border-ink-400'"
+              @click="activeProjectFilter = filter.id"
+              :aria-pressed="(activeProjectFilter === filter.id).toString()"
+              x-text="filter.label"></button>
+          </template>
+        </div>
+
+        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3" aria-live="polite">
+          <template x-for="project in visibleProjects" :key="project.title">
+            <article class="group flex flex-col overflow-hidden rounded-2xl border border-ink-200 bg-white transition-colors hover:border-brand-300">
+              <button type="button" class="relative block aspect-[16/10] w-full cursor-zoom-in overflow-hidden bg-ink-100"
+                @click="openModal(project.large, project.title, project.description)"
+                :aria-label="'Ampliar imagem: ' + project.title">
+                <img :src="project.image" :alt="project.alt" width="800" height="500" loading="lazy" :class="project.imagePosition || 'object-center'" class="size-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+              </button>
+              <div class="flex flex-1 flex-col p-6">
+                <p class="text-xs font-bold uppercase tracking-[0.08em] text-brand-700" x-text="project.type"></p>
+                <h3 class="mt-2 text-lg font-bold" x-text="project.title"></h3>
+                <p class="mt-2.5 text-[0.9375rem] leading-relaxed text-ink-700" x-text="project.description"></p>
+                <div class="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-5">
+                  <a x-show="project.link" :href="project.link" target="_blank" rel="noopener noreferrer" class="text-link text-[0.9375rem]">
+                    <span x-text="project.linkLabel || 'Visitar site'"></span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i><span class="sr-only"> (abre em nova aba)</span>
+                  </a>
+                  <button x-show="project.secondImage" type="button" class="text-link text-[0.9375rem]"
+                    @click="openModal(project.secondImage, project.title + ' — outra captura', 'Imagem complementar do projeto ' + project.title + '.')">
+                    Ver outra captura <i class="fa-solid fa-images text-xs" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section id="empresa" class="section relative isolate overflow-hidden bg-ink-50" aria-labelledby="sobre-titulo">
+      <div class="contours absolute inset-0 -z-10 opacity-[0.07]" aria-hidden="true"></div>
+      <div class="container-x grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
+        <div>
+          <p class="eyebrow">Sobre a empresa</p>
+          <h2 id="sobre-titulo" class="section-title">Tecnologia geográfica com propósito — e com gente por trás.</h2>
+          <div class="mt-6 space-y-5 text-lg leading-relaxed text-ink-700">
+            <p>A Acesso Livre Consultoria desenvolve soluções em geotecnologias com softwares livres e de código aberto. Unimos desenvolvimento de sistemas, informação geográfica e experiência de uso para apoiar organizações em seus desafios territoriais.</p>
+            <p>Acreditamos que ferramentas abertas favorecem transparência, interoperabilidade e liberdade para adaptar cada solução às necessidades de quem vai usá-la. Por isso, além de construir, fazemos questão de ensinar.</p>
+          </div>
+          <p class="mt-8 flex items-center gap-3 text-ink-800">
+            <span class="grid size-10 place-items-center rounded-full bg-white text-brand-700 ring-1 ring-ink-200" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+            <span>Somos de <strong class="font-semibold">João Pessoa, Paraíba</strong>.</span>
+          </p>
+        </div>
+
+        <aside class="self-start rounded-2xl border border-ink-200 bg-white p-7 sm:p-8" aria-labelledby="areas-titulo">
+          <h3 id="areas-titulo" class="text-lg font-bold">Contextos em que já atuamos</h3>
+          <p class="mt-2 text-[0.9375rem] text-ink-600">Com base nos projetos e plugins apresentados nesta página.</p>
+          <ul class="mt-6 divide-y divide-ink-100 text-[0.9375rem] text-ink-800">
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-road w-5 text-center text-brand-700" aria-hidden="true"></i>Planejamento rodoviário</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-seedling w-5 text-center text-brand-700" aria-hidden="true"></i>Pesquisa ambiental e semiárido</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-tractor w-5 text-center text-brand-700" aria-hidden="true"></i>Monitoramento de imóveis rurais</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-lightbulb w-5 text-center text-brand-700" aria-hidden="true"></i>Gestão de iluminação pública</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-tower-broadcast w-5 text-center text-brand-700" aria-hidden="true"></i>Telecomunicações</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-city w-5 text-center text-brand-700" aria-hidden="true"></i>Cadastro territorial urbano e rural</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-route w-5 text-center text-brand-700" aria-hidden="true"></i>Rotas e acessibilidade urbana</li>
+            <li class="flex items-center gap-3 py-3"><i class="fa-solid fa-mountain w-5 text-center text-brand-700" aria-hidden="true"></i>Dados de relevo e terreno</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PERGUNTAS FREQUENTES ============ -->
+    <section id="perguntas" class="section bg-white" aria-labelledby="faq-titulo">
+      <div class="container-x grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
+        <div>
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 id="faq-titulo" class="section-title">Sem jargão.</h2>
+          <p class="section-lede">Algumas dúvidas comuns de quem está começando a conversar sobre geotecnologias.</p>
+        </div>
+
+        <div class="divide-y divide-ink-200 border-y border-ink-200">
+          <div x-data="{ open: false }">
+            <h3>
+              <button type="button" class="flex w-full items-center justify-between gap-6 py-5 text-left text-lg font-bold text-ink-950 hover:text-brand-700" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-1">
+                O que é um WebGIS?
+                <i class="fa-solid fa-plus shrink-0 text-sm text-brand-700 transition-transform" :class="open && 'rotate-45'" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-1" x-show="open" x-collapse x-cloak>
+              <p class="pb-6 leading-relaxed text-ink-700">É um sistema de informações geográficas que funciona no navegador. Em vez de instalar programas específicos, as pessoas acessam mapas, consultam dados e geram relatórios por um endereço na internet, no computador ou no celular.</p>
+            </div>
+          </div>
+          <div x-data="{ open: false }">
+            <h3>
+              <button type="button" class="flex w-full items-center justify-between gap-6 py-5 text-left text-lg font-bold text-ink-950 hover:text-brand-700" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-2">
+                O que é um plugin para QGIS e quando vale a pena?
+                <i class="fa-solid fa-plus shrink-0 text-sm text-brand-700 transition-transform" :class="open && 'rotate-45'" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-2" x-show="open" x-collapse x-cloak>
+              <p class="pb-6 leading-relaxed text-ink-700">O QGIS é um software livre de geoprocessamento, e um plugin é uma ferramenta extra instalada nele. Costuma valer a pena quando a equipe repete as mesmas etapas com frequência ou precisa garantir que todos sigam o mesmo procedimento. Exemplos são os nossos plugins de código aberto para calcular rotas e isócronas e para baixar dados de relevo do INPE, apresentados em <a href="#portfolio" class="text-link" @click="activeProjectFilter = 'plugins'">Projetos e plugins</a>.</p>
+            </div>
+          </div>
+          <div x-data="{ open: false }">
+            <h3>
+              <button type="button" class="flex w-full items-center justify-between gap-6 py-5 text-left text-lg font-bold text-ink-950 hover:text-brand-700" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-3">
+                Por que usar software livre e de código aberto?
+                <i class="fa-solid fa-plus shrink-0 text-sm text-brand-700 transition-transform" :class="open && 'rotate-45'" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-3" x-show="open" x-collapse x-cloak>
+              <p class="pb-6 leading-relaxed text-ink-700">Ferramentas como QGIS, PostGIS e GeoServer não exigem pagamento de licenças e seguem padrões abertos. Isso favorece a transparência, a integração com outros sistemas e a liberdade para adaptar a solução sem ficar preso a um único fornecedor.</p>
+            </div>
+          </div>
+          <div x-data="{ open: false }">
+            <h3>
+              <button type="button" class="flex w-full items-center justify-between gap-6 py-5 text-left text-lg font-bold text-ink-950 hover:text-brand-700" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-4">
+                Como funcionam os treinamentos?
+                <i class="fa-solid fa-plus shrink-0 text-sm text-brand-700 transition-transform" :class="open && 'rotate-45'" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq-4" x-show="open" x-collapse x-cloak>
+              <p class="pb-6 leading-relaxed text-ink-700">Os treinamentos podem ser a distância ou in-company, com turmas fechadas para equipes e instituições. Os temas incluem QGIS, GRASS GIS, PostgreSQL/PostGIS, GeoServer, Python/GeoDjango e Leaflet. Fale conosco para consultar turmas e formatos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHAMADA FINAL + CONTATO ============ -->
+    <section id="contato" class="section relative isolate overflow-hidden bg-brand-950 text-brand-100" aria-labelledby="contato-titulo">
+      <div class="dot-grid-dark absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_60%_80%_at_0%_0%,#000,transparent_75%)]" aria-hidden="true"></div>
+      <div class="container-x grid gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+        <div>
+          <p class="eyebrow eyebrow-on-dark">Vamos conversar</p>
+          <h2 id="contato-titulo" class="section-title !text-white">Tem um projeto, um treinamento ou um desafio com dados geográficos?</h2>
+          <p class="mt-5 max-w-lg text-lg leading-relaxed text-brand-100/90">Conte um pouco sobre o que você precisa. Uma boa solução começa com uma boa conversa.</p>
+
+          <ul class="mt-10 space-y-3">
+            <li>
+              <a href="https://wa.me/5583988998853?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20com%20a%20Acesso%20Livre%20Consultoria." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 rounded-xl border border-white/15 p-4 transition-colors hover:border-white/40 hover:bg-white/5">
+                <span class="grid size-11 shrink-0 place-items-center rounded-lg bg-white/10 text-xl text-white" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
+                <span><span class="block text-sm text-brand-200">WhatsApp</span><span class="block font-semibold text-white">(83) 98899-8853</span></span>
+                <i class="fa-solid fa-arrow-up-right-from-square ml-auto text-sm text-brand-200" aria-hidden="true"></i><span class="sr-only"> (abre em nova aba)</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:acessolivre.tecnologia@gmail.com" class="flex items-center gap-4 rounded-xl border border-white/15 p-4 transition-colors hover:border-white/40 hover:bg-white/5">
+                <span class="grid size-11 shrink-0 place-items-center rounded-lg bg-white/10 text-lg text-white" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                <span class="min-w-0"><span class="block text-sm text-brand-200">E-mail</span><span class="block break-all font-semibold text-white">acessolivre.tecnologia@gmail.com</span></span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+5583988998853" class="flex items-center gap-4 rounded-xl border border-white/15 p-4 transition-colors hover:border-white/40 hover:bg-white/5">
+                <span class="grid size-11 shrink-0 place-items-center rounded-lg bg-white/10 text-lg text-white" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                <span><span class="block text-sm text-brand-200">Telefone</span><span class="block font-semibold text-white">(83) 98899-8853</span></span>
+              </a>
+            </li>
+          </ul>
+
+          <address class="mt-8 flex gap-3 not-italic leading-relaxed text-brand-100/90">
+            <i class="fa-solid fa-location-dot mt-1 text-brand-300" aria-hidden="true"></i>
+            <span>Rua Fco. Mendes, 22 – Estados<br />João Pessoa – PB, 58031-270<br />
+              <span class="mt-2 inline-flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                <a href="https://www.openstreetmap.org/search?query=Rua%20Fco.%20Mendes%2C%2022%2C%20Jo%C3%A3o%20Pessoa%2C%20PB" target="_blank" rel="noopener noreferrer" class="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Ver no OpenStreetMap<span class="sr-only"> (abre em nova aba)</span></a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Fco.+Mendes%2C+22%2C+Jo%C3%A3o+Pessoa+PB" target="_blank" rel="noopener noreferrer" class="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Ver no Google Maps<span class="sr-only"> (abre em nova aba)</span></a>
+              </span>
+            </span>
+          </address>
+        </div>
+
+        <div class="rounded-2xl bg-white p-6 text-ink-800 shadow-2xl shadow-black/20 sm:p-8">
+          <h3 class="text-xl font-bold">Escreva para a gente</h3>
+          <p class="mt-1.5 text-[0.9375rem] text-ink-600">O formulário prepara uma mensagem para você enviar pelo WhatsApp ou por e-mail. Campos com * são obrigatórios.</p>
+
+          <form x-ref="contactForm" class="mt-6 grid gap-5" @submit.prevent="sendWhatsApp()">
+            <div>
+              <label for="f-nome" class="field-label">Seu nome *</label>
+              <input id="f-nome" type="text" class="field" x-model="form.nome" autocomplete="name" required placeholder="Como podemos chamar você?" />
+            </div>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="f-email" class="field-label">E-mail</label>
+                <input id="f-email" type="email" class="field" x-model="form.email" autocomplete="email" placeholder="voce@empresa.com" />
+              </div>
+              <div>
+                <label for="f-telefone" class="field-label">Telefone</label>
+                <input id="f-telefone" type="tel" class="field" x-model="form.telefone" autocomplete="tel" placeholder="(00) 00000-0000" />
+              </div>
+            </div>
+            <div>
+              <label for="f-assunto" class="field-label">Assunto</label>
+              <select id="f-assunto" class="field" x-model="form.interesse">
+                <optgroup label="Projetos">
+                  <option>Sistema WebGIS</option>
+                  <option>Plugin para QGIS</option>
+                  <option>Ciência de dados</option>
+                  <option>Desenvolvimento de sistemas</option>
+                  <option>Implantação de SIG</option>
+                </optgroup>
+                <optgroup label="Treinamentos">
+                  <option>Treinamento QGIS</option>
+                  <option>Treinamento GRASS GIS</option>
+                  <option>Treinamento PostgreSQL e PostGIS</option>
+                  <option>Treinamento Python e GeoDjango</option>
+                  <option>Treinamento GeoServer</option>
+                  <option>Treinamento Leaflet.js</option>
+                  <option>Capacitação in-company</option>
+                </optgroup>
+                <option>Outro assunto</option>
+              </select>
+            </div>
+            <div>
+              <label for="f-mensagem" class="field-label">Mensagem</label>
+              <textarea id="f-mensagem" class="field min-h-28 resize-y" rows="4" x-model="form.mensagem" placeholder="Conte brevemente o que você precisa."></textarea>
+            </div>
+            <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <button type="submit" class="btn btn-primary"><i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> Continuar no WhatsApp</button>
+              <button type="button" class="btn btn-secondary" @click="sendEmail()"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Preparar e-mail</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="border-t border-ink-100 bg-white">
+    <div class="container-x grid gap-10 py-14 md:grid-cols-[1.3fr_1fr_1fr]">
+      <div>
+        <a href="#inicio" class="inline-block rounded-md" aria-label="Acesso Livre Consultoria — voltar ao início">
+          <picture>
+            <source srcset="/images/otimizadas/logomarca-520.webp" type="image/webp" />
+            <img src="/images/otimizadas/logomarca-520.png" alt="Acesso Livre Consultoria" width="520" height="189" loading="lazy" class="h-12 w-auto" />
+          </picture>
+        </a>
+        <p class="mt-4 max-w-xs text-[0.9375rem] leading-relaxed text-ink-600">WebGIS, plugins para QGIS, treinamentos em GIS open source e ciência de dados, com tecnologias livres.</p>
+      </div>
+      <nav aria-labelledby="rodape-nav">
+        <h2 id="rodape-nav" class="text-sm font-bold uppercase tracking-[0.08em] text-ink-900">Navegação</h2>
+        <ul class="mt-4 space-y-2.5 text-[0.9375rem] text-ink-700">
+          <li><a href="#servicos" class="hover:text-brand-700">Serviços</a></li>
+          <li><a href="#como-funciona" class="hover:text-brand-700">Como trabalhamos</a></li>
+          <li><a href="#treinamentos" class="hover:text-brand-700">Treinamentos</a></li>
+          <li><a href="#portfolio" class="hover:text-brand-700">Projetos</a></li>
+          <li><a href="#empresa" class="hover:text-brand-700">Sobre</a></li>
+          <li><a href="#contato" class="hover:text-brand-700">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-[0.08em] text-ink-900">Contato</h2>
+        <ul class="mt-4 space-y-2.5 text-[0.9375rem] text-ink-700">
+          <li><a href="mailto:acessolivre.tecnologia@gmail.com" class="break-all hover:text-brand-700">acessolivre.tecnologia@gmail.com</a></li>
+          <li><a href="tel:+5583988998853" class="hover:text-brand-700">(83) 98899-8853</a></li>
+          <li>João Pessoa – PB</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-ink-100">
+      <p class="container-x py-6 text-sm text-ink-600">© <span x-text="new Date().getFullYear()"></span> Acesso Livre Consultoria</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL DE IMAGEM ============ -->
+  <div class="fixed inset-0 z-50 grid place-items-center bg-ink-950/80 p-3 sm:p-6" x-show="modalImage" x-transition.opacity x-cloak
+    x-ref="modal" role="dialog" aria-modal="true" :aria-label="modalTitle"
+    @click.self="closeModal()" @keydown.tab="trapModalFocus($event)">
+    <div class="max-h-[92vh] w-full max-w-5xl overflow-auto rounded-2xl bg-white p-3 shadow-2xl sm:p-4">
+      <div class="flex items-start justify-between gap-4 px-1 pb-3 pt-1">
+        <div>
+          <h2 class="text-lg font-bold" x-text="modalTitle"></h2>
+          <p class="mt-1 text-sm text-ink-600" x-text="modalDesc"></p>
+        </div>
+        <button x-ref="modalClose" type="button" class="grid size-11 shrink-0 place-items-center rounded-lg border border-ink-200 text-ink-900 hover:bg-ink-50" @click="closeModal()" aria-label="Fechar imagem">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <img :src="modalImage" :alt="modalTitle" class="max-h-[72vh] w-full rounded-lg bg-ink-50 object-contain" />
+    </div>
+  </div>
 </body>
 </html>

@@ -1,0 +1,249 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Tokens da marca
+   Ciano da logomarca (#04AADE) é usado em elementos decorativos.
+   Para texto e botões sobre fundo claro usamos brand-700 (#0B6F91),
+   que atende a WCAG AA (contraste ≥ 4.5:1).
+------------------------------------------------------------------- */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --color-brand-50: #ecf8fc;
+  --color-brand-100: #d3eff8;
+  --color-brand-200: #a8def0;
+  --color-brand-300: #6cc8e6;
+  --color-brand-400: #2bb5e3;
+  --color-brand-500: #04aade;
+  --color-brand-600: #0590bd;
+  --color-brand-700: #0b6f91;
+  --color-brand-800: #0d5872;
+  --color-brand-900: #0e475c;
+  --color-brand-950: #082d3b;
+
+  --color-ink-50: #f4f7f8;
+  --color-ink-100: #e9eff1;
+  --color-ink-200: #d6e0e3;
+  --color-ink-300: #b4c4c9;
+  --color-ink-400: #8a9ea5;
+  --color-ink-500: #667d85;
+  --color-ink-600: #4c636b;
+  --color-ink-700: #3a4f57;
+  --color-ink-800: #263a42;
+  --color-ink-900: #172a31;
+  --color-ink-950: #0e1d23;
+}
+
+/* ------------------------------------------------------------------
+   Base
+------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-width: 320px;
+    font-family: var(--font-sans);
+    color: var(--color-ink-800);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body.modal-open { overflow: hidden; }
+
+  h1, h2, h3 {
+    color: var(--color-ink-950);
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  ::selection { color: #fff; background: var(--color-brand-700); }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand-600);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  [x-cloak] { display: none !important; }
+}
+
+/* ------------------------------------------------------------------
+   Componentes reutilizáveis
+------------------------------------------------------------------- */
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 640px) { .container-x { padding-inline: 2rem; } }
+
+  .section { padding-block: 5rem; }
+  @media (min-width: 1024px) { .section { padding-block: 7rem; } }
+
+  /* Rótulo acima dos títulos */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .625rem;
+    margin-bottom: 1rem;
+    color: var(--color-brand-700);
+    font-size: .8125rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .eyebrow::before {
+    width: .5rem;
+    height: .5rem;
+    border-radius: 2px;
+    background: var(--color-brand-500);
+    content: "";
+  }
+  .eyebrow-on-dark { color: var(--color-brand-300); }
+
+  .section-title {
+    font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -.03em;
+    line-height: 1.1;
+  }
+
+  .section-lede {
+    margin-top: 1rem;
+    max-width: 40rem;
+    color: var(--color-ink-600);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+
+  /* Botões */
+  .btn {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    gap: .625rem;
+    padding: .75rem 1.375rem;
+    border: 1px solid transparent;
+    border-radius: .625rem;
+    font-size: .9375rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .btn-primary { color: #fff; background: var(--color-brand-700); }
+  .btn-primary:hover { background: var(--color-brand-800); }
+  .btn-secondary { border-color: var(--color-ink-300); color: var(--color-ink-900); background: #fff; }
+  .btn-secondary:hover { border-color: var(--color-brand-700); color: var(--color-brand-800); }
+  .btn-light { color: var(--color-ink-950); background: #fff; }
+  .btn-light:hover { background: var(--color-brand-100); }
+  .btn-ghost-light { border-color: rgb(255 255 255 / .35); color: #fff; }
+  .btn-ghost-light:hover { border-color: #fff; background: rgb(255 255 255 / .08); }
+
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--color-brand-700);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    transition: text-decoration-color .18s ease, color .18s ease;
+  }
+  .text-link:hover { color: var(--color-brand-800); text-decoration-color: currentColor; }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: .25rem .625rem;
+    border: 1px solid var(--color-ink-200);
+    border-radius: 999px;
+    color: var(--color-ink-700);
+    background: #fff;
+    font-size: .8125rem;
+    font-weight: 600;
+  }
+
+  /* Campos do formulário */
+  .field-label {
+    display: block;
+    margin-bottom: .375rem;
+    color: var(--color-ink-800);
+    font-size: .875rem;
+    font-weight: 700;
+  }
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    padding: .75rem .875rem;
+    border: 1px solid var(--color-ink-300);
+    border-radius: .5rem;
+    color: var(--color-ink-950);
+    background: #fff;
+    font-size: 1rem;
+    transition: border-color .16s ease, box-shadow .16s ease;
+  }
+  .field::placeholder { color: var(--color-ink-500); }
+  .field:focus {
+    border-color: var(--color-brand-700);
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(4 170 222 / .25);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Elementos visuais cartográficos (sutis, apenas decorativos)
+------------------------------------------------------------------- */
+@layer components {
+  /* Malha de pontos — referência ao mapa pontilhado da logomarca */
+  .dot-grid {
+    background-image: radial-gradient(var(--color-ink-300) 1.1px, transparent 1.3px);
+    background-size: 20px 20px;
+  }
+  .dot-grid-dark {
+    background-image: radial-gradient(rgb(108 200 230 / .22) 1.1px, transparent 1.3px);
+    background-size: 22px 22px;
+  }
+  .fade-mask {
+    -webkit-mask-image: radial-gradient(ellipse 70% 70% at 75% 35%, #000 10%, transparent 75%);
+    mask-image: radial-gradient(ellipse 70% 70% at 75% 35%, #000 10%, transparent 75%);
+  }
+
+  /* Curvas de nível */
+  .contours {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='380' viewBox='0 0 520 380' fill='none'%3E%3Cg stroke='%230B6F91' stroke-width='1'%3E%3Cpath d='M-20 80C35 10 132 25 181 78s100 52 151 11 108-52 192-9'/%3E%3Cpath d='M-30 108C27 37 126 52 175 105s102 52 154 11 111-52 195-9'/%3E%3Cpath d='M-40 136C18 65 120 80 169 133s104 52 157 11 114-52 198-9'/%3E%3Cpath d='M-40 270c64-71 154-53 207 0s99 50 151 7 116-48 203 0'/%3E%3Cpath d='M-30 298c64-71 154-53 207 0s99 50 151 7 116-48 203 0'/%3E%3Cpath d='M-20 326c64-71 154-53 207 0s99 50 151 7 116-48 203 0'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 520px 380px;
+  }
+
+  /* Linha tracejada que liga as etapas — como uma rota no mapa */
+  .route-line {
+    background-image: linear-gradient(90deg, var(--color-brand-300) 55%, transparent 0);
+    background-size: 12px 2px;
+    background-repeat: repeat-x;
+  }
+  .route-line-vertical {
+    background-image: linear-gradient(180deg, var(--color-brand-300) 55%, transparent 0);
+    background-size: 2px 12px;
+    background-repeat: repeat-y;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
